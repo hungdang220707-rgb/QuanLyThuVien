@@ -1,6 +1,5 @@
 public class SachGiaoKhoa extends Sach {
-    private String tinhTrang; // "moi" hoặc "cu"
-
+    private String tinhTrang;
     public SachGiaoKhoa(String maSach, String tenSach, double donGia, int soLuong, String tinhTrang) {
         super(maSach, tenSach, donGia, soLuong);
         this.tinhTrang = tinhTrang;

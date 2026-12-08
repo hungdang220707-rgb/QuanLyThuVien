@@ -1,5 +1,5 @@
 public class SachThamKhao extends Sach {
-    private double thue; // Ví dụ: 0.1 cho 10%
+    private double thue;
 
     public SachThamKhao(String maSach, String tenSach, double donGia, int soLuong, double thue) {
         super(maSach, tenSach, donGia, soLuong);
